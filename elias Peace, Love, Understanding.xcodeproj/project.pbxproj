@@ -1,0 +1,557 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		24ED76FA2EBE9D7600F0BEB0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24ED76E12EBE9D7400F0BEB0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24ED76E82EBE9D7400F0BEB0;
+			remoteInfo = "elias Peace, Love, Understanding";
+		};
+		24ED77042EBE9D7600F0BEB0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 24ED76E12EBE9D7400F0BEB0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 24ED76E82EBE9D7400F0BEB0;
+			remoteInfo = "elias Peace, Love, Understanding";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		24ED76E92EBE9D7400F0BEB0 /* elias Peace, Love, Understanding.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "elias Peace, Love, Understanding.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		24ED76F92EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "elias Peace, Love, UnderstandingTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		24ED77032EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "elias Peace, Love, UnderstandingUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		24ED76EB2EBE9D7400F0BEB0 /* elias Peace, Love, Understanding */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "elias Peace, Love, Understanding";
+			sourceTree = "<group>";
+		};
+		24ED76FC2EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "elias Peace, Love, UnderstandingTests";
+			sourceTree = "<group>";
+		};
+		24ED77062EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "elias Peace, Love, UnderstandingUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		24ED76E62EBE9D7400F0BEB0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24ED76F62EBE9D7600F0BEB0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24ED77002EBE9D7600F0BEB0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		24ED76E02EBE9D7400F0BEB0 = {
+			isa = PBXGroup;
+			children = (
+				24ED76EB2EBE9D7400F0BEB0 /* elias Peace, Love, Understanding */,
+				24ED76FC2EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests */,
+				24ED77062EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests */,
+				24ED76EA2EBE9D7400F0BEB0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		24ED76EA2EBE9D7400F0BEB0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				24ED76E92EBE9D7400F0BEB0 /* elias Peace, Love, Understanding.app */,
+				24ED76F92EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests.xctest */,
+				24ED77032EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		24ED76E82EBE9D7400F0BEB0 /* elias Peace, Love, Understanding */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24ED770D2EBE9D7600F0BEB0 /* Build configuration list for PBXNativeTarget "elias Peace, Love, Understanding" */;
+			buildPhases = (
+				24ED76E52EBE9D7400F0BEB0 /* Sources */,
+				24ED76E62EBE9D7400F0BEB0 /* Frameworks */,
+				24ED76E72EBE9D7400F0BEB0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				24ED76EB2EBE9D7400F0BEB0 /* elias Peace, Love, Understanding */,
+			);
+			name = "elias Peace, Love, Understanding";
+			packageProductDependencies = (
+			);
+			productName = "elias Peace, Love, Understanding";
+			productReference = 24ED76E92EBE9D7400F0BEB0 /* elias Peace, Love, Understanding.app */;
+			productType = "com.apple.product-type.application";
+		};
+		24ED76F82EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24ED77102EBE9D7600F0BEB0 /* Build configuration list for PBXNativeTarget "elias Peace, Love, UnderstandingTests" */;
+			buildPhases = (
+				24ED76F52EBE9D7600F0BEB0 /* Sources */,
+				24ED76F62EBE9D7600F0BEB0 /* Frameworks */,
+				24ED76F72EBE9D7600F0BEB0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24ED76FB2EBE9D7600F0BEB0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				24ED76FC2EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests */,
+			);
+			name = "elias Peace, Love, UnderstandingTests";
+			packageProductDependencies = (
+			);
+			productName = "elias Peace, Love, UnderstandingTests";
+			productReference = 24ED76F92EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		24ED77022EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24ED77132EBE9D7600F0BEB0 /* Build configuration list for PBXNativeTarget "elias Peace, Love, UnderstandingUITests" */;
+			buildPhases = (
+				24ED76FF2EBE9D7600F0BEB0 /* Sources */,
+				24ED77002EBE9D7600F0BEB0 /* Frameworks */,
+				24ED77012EBE9D7600F0BEB0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24ED77052EBE9D7600F0BEB0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				24ED77062EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests */,
+			);
+			name = "elias Peace, Love, UnderstandingUITests";
+			packageProductDependencies = (
+			);
+			productName = "elias Peace, Love, UnderstandingUITests";
+			productReference = 24ED77032EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		24ED76E12EBE9D7400F0BEB0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					24ED76E82EBE9D7400F0BEB0 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					24ED76F82EBE9D7600F0BEB0 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 24ED76E82EBE9D7400F0BEB0;
+					};
+					24ED77022EBE9D7600F0BEB0 = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = 24ED76E82EBE9D7400F0BEB0;
+					};
+				};
+			};
+			buildConfigurationList = 24ED76E42EBE9D7400F0BEB0 /* Build configuration list for PBXProject "elias Peace, Love, Understanding" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 24ED76E02EBE9D7400F0BEB0;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 24ED76EA2EBE9D7400F0BEB0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				24ED76E82EBE9D7400F0BEB0 /* elias Peace, Love, Understanding */,
+				24ED76F82EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingTests */,
+				24ED77022EBE9D7600F0BEB0 /* elias Peace, Love, UnderstandingUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24ED76E72EBE9D7400F0BEB0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24ED76F72EBE9D7600F0BEB0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24ED77012EBE9D7600F0BEB0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		24ED76E52EBE9D7400F0BEB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24ED76F52EBE9D7600F0BEB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		24ED76FF2EBE9D7600F0BEB0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		24ED76FB2EBE9D7600F0BEB0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24ED76E82EBE9D7400F0BEB0 /* elias Peace, Love, Understanding */;
+			targetProxy = 24ED76FA2EBE9D7600F0BEB0 /* PBXContainerItemProxy */;
+		};
+		24ED77052EBE9D7600F0BEB0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 24ED76E82EBE9D7400F0BEB0 /* elias Peace, Love, Understanding */;
+			targetProxy = 24ED77042EBE9D7600F0BEB0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		24ED770B2EBE9D7600F0BEB0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		24ED770C2EBE9D7600F0BEB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		24ED770E2EBE9D7600F0BEB0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"elias Peace, Love, Understanding/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.elias-Peace--Love--Understanding";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		24ED770F2EBE9D7600F0BEB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"elias Peace, Love, Understanding/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.elias-Peace--Love--Understanding";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		24ED77112EBE9D7600F0BEB0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.elias-Peace--Love--UnderstandingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/elias Peace, Love, Understanding.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/elias Peace, Love, Understanding";
+			};
+			name = Debug;
+		};
+		24ED77122EBE9D7600F0BEB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.elias-Peace--Love--UnderstandingTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/elias Peace, Love, Understanding.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/elias Peace, Love, Understanding";
+			};
+			name = Release;
+		};
+		24ED77142EBE9D7600F0BEB0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.elias-Peace--Love--UnderstandingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "elias Peace, Love, Understanding";
+			};
+			name = Debug;
+		};
+		24ED77152EBE9D7600F0BEB0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "ramirez.elias-Peace--Love--UnderstandingUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "elias Peace, Love, Understanding";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24ED76E42EBE9D7400F0BEB0 /* Build configuration list for PBXProject "elias Peace, Love, Understanding" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24ED770B2EBE9D7600F0BEB0 /* Debug */,
+				24ED770C2EBE9D7600F0BEB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24ED770D2EBE9D7600F0BEB0 /* Build configuration list for PBXNativeTarget "elias Peace, Love, Understanding" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24ED770E2EBE9D7600F0BEB0 /* Debug */,
+				24ED770F2EBE9D7600F0BEB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24ED77102EBE9D7600F0BEB0 /* Build configuration list for PBXNativeTarget "elias Peace, Love, UnderstandingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24ED77112EBE9D7600F0BEB0 /* Debug */,
+				24ED77122EBE9D7600F0BEB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		24ED77132EBE9D7600F0BEB0 /* Build configuration list for PBXNativeTarget "elias Peace, Love, UnderstandingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				24ED77142EBE9D7600F0BEB0 /* Debug */,
+				24ED77152EBE9D7600F0BEB0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 24ED76E12EBE9D7400F0BEB0 /* Project object */;
+}
